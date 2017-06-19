@@ -1,12 +1,19 @@
 ![](http://i.imgur.com/KVpnNDR.png)
 
-**due to css modifications (i'm still working on it) the css file that has the newest features might be one of these 2 links:**
+Dubtrack Neon
 
-* link: https://rawgit.com/Brotat0/dubtrack_css/master/CSS_dubtrack.css
-* link: https://rawgit.com/Brotat0/dubtrack_css/master/CSS-dubtrack.css
+Main colour: #5de514
+
+* Link: https://brotat0.github.io/dubtrackneon.css
+* Tampermonkey Link: https://git.io/vQvz4
+***
 
 
-Feel free to fork
+![](http://i.imgur.com/Wbn0OlR.png)
 
+revMediumpurple
 
-* ### Main colour: #5de514
+Main colour: Mediumpurple (#9370db)
+
+* Link: https://brotat0.github.io/dubtrackmediumpurple.css
+* Tampermonkey Link: https://git.io/vQvzu

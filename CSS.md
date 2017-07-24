@@ -1,5 +1,5 @@
-* [Custom CSS](https://git.io/v7quf)
-* Notification Sounds
+* [Custom CSS](https://git.io/vQvxV#CSS)
+* [Notification Sounds](https://git.io/vQvxV#sounds)
 ***
 
 ## CSS

@@ -1,5 +1,4 @@
-Content:
-* Custom CSS
+* [Custom CSS](https://git.io/v7quf)
 * Notification Sounds
 ***
 

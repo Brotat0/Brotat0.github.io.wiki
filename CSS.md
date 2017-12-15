@@ -1,5 +1,4 @@
 # Dubtrack
-# MyAnimeList
 
 
 * [Custom CSS](https://git.io/vQvxV#CSS)
@@ -37,3 +36,14 @@ Links:
 * Minami Shimada (Baka to Test to Shoukanjuu): https://brotat0.github.io/Sounds/Haro-Haro.mp3
 * Shiro (No Game No Life) - Fight: https://brotat0.github.io/Sounds/Shiro-Fight.mp3
 * nb3's Tuturu: https://brotat0.github.io/Sounds/nb3_TUTURU.mp3
+***
+
+
+
+# MyAnimeList
+
+### CSS
+
+Links:
+[1.](https://brotat0.github.io/CSS/MAL/dion_mal.css) 
+

@@ -52,7 +52,5 @@ Links:
 
 Links:
 
-* [Link 1](https://brotat0.github.io/CSS/MAL/dion_mal.css)
-
-[Preview](https://i.imgur.com/KaSqHCa.png)
+* [Link 1](https://brotat0.github.io/CSS/MAL/dion_mal.css) | [Preview](https://i.imgur.com/KaSqHCa.png)
 

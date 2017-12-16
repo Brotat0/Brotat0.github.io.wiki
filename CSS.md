@@ -19,8 +19,8 @@ Dubtrack Neon
 
 Main colour: #5de514
 
-* Dub+ Link: https://brotat0.github.io/CSS/dubtrackneon.css
-* Tampermonkey Link: https://git.io/vQkAu
+* [Dub+ Link](https://brotat0.github.io/CSS/dubtrackneon.css)
+* [Tampermonkey Link](https://git.io/vQkAu)
 ***
 
 
@@ -30,8 +30,8 @@ Dubtrack Mediumpurple
 
 Main colour: Mediumpurple (#9370db)
 
-* Dub+ Link: https://brotat0.github.io/CSS/mediumpurple.css
-* Tampermonkey Link: https://git.io/vQkA6
+* [Dub+ Link](https://brotat0.github.io/CSS/mediumpurple.css)
+* [Tampermonkey Link](https://git.io/vQkA6)
 ***
 
 
@@ -39,9 +39,9 @@ Main colour: Mediumpurple (#9370db)
 
 Links:
 
-* Minami Shimada (Baka to Test to Shoukanjuu): https://brotat0.github.io/Sounds/Haro-Haro.mp3
-* Shiro (No Game No Life) - Fight: https://brotat0.github.io/Sounds/Shiro-Fight.mp3
-* nb3's Tuturu: https://brotat0.github.io/Sounds/nb3_TUTURU.mp3
+* [Minami Shimada (Baka to Test to Shoukanjuu)](https://brotat0.github.io/Sounds/Haro-Haro.mp3)
+* [Shiro (No Game No Life) - Fight](https://brotat0.github.io/Sounds/Shiro-Fight.mp3)
+* [nb3's Tuturu](https://brotat0.github.io/Sounds/nb3_TUTURU.mp3)
 ***
 
 
@@ -52,5 +52,5 @@ Links:
 
 Links:
 
-* [Link 1](https://brotat0.github.io/CSS/MAL/dion_mal.css) | ![Preview](https://i.imgur.com/KaSqHCa.png)
+* [Link 1](https://brotat0.github.io/CSS/MAL/dion_mal.css) | [Preview](https://i.imgur.com/KaSqHCa.png)
 

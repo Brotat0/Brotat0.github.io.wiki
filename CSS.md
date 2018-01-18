@@ -26,7 +26,7 @@ Main colour: #5de514
 
 ![](http://i.imgur.com/Wbn0OlR.png)
 
-Dubtrack Mediumpurple
+Dionysis #1
 
 Main colour: Mediumpurple (#9370db)
 

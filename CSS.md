@@ -26,14 +26,21 @@ Main colour: #5de514
 
 ![](http://i.imgur.com/Wbn0OlR.png)
 
-Dionysis #1
+Dionysis #2
 
 Main colour: Mediumpurple (#9370db)
 
 * [Dub+ Link](https://brotat0.github.io/CSS/mediumpurple.css)
 * [Tampermonkey Link](https://git.io/vQkA6)
+
 ***
 
+![](https://i.imgur.com/10aihmf.png)
+
+Dionysis #3
+
+* [Dub+ Link](https://brotat0.github.io/CSS/dionysis3.css)
+* [Tampermonkey Link](https://git.io/vN0h0)
 
 ## Sounds
 

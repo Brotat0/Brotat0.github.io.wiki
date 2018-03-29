@@ -58,7 +58,9 @@ Links:
 
 ### CSS
 
-Links:
+![](https://i.imgur.com/rzsNKsA.png)
 
-* [Link 1](https://brotat0.github.io/CSS/MAL/dion_mal.css) | [Preview](https://i.imgur.com/rzsNKsA.png)
+* [Custom CSS](https://brotat0.github.io/CSS/MAL/dion_mal.css)
+* [Tampermonkey](https://git.io/vxVwu)
 
+**I recommend using this CSS with [this](https://myanimelist.net/ownlist/style/theme/2) MAL style**

@@ -48,7 +48,7 @@ Links:
 
 * [Minami Shimada (Baka to Test to Shoukanjuu)](https://brotat0.github.io/Sounds/Haro-Haro.mp3)
 * [Shiro (No Game No Life) - Fight](https://brotat0.github.io/Sounds/Shiro-Fight.mp3)
-* [nb3's Tuturu](https://brotat0.github.io/Sounds/nb3_TUTURU.mp3)
+* [Tuturu](https://brotat0.github.io/Sounds/nb3_TUTURU.mp3)
 * [Jar Jar Binks - Ahh Moi Moi](https://brotat0.github.io/Sounds/Jar%20Jar%20Binks%20-%20Ahh%20Moi%20Moi.mp3)
 ***
 

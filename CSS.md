@@ -1,3 +1,6 @@
+> DISCLAIMER: I suck at this so these files might not work for you. I did these for my 1280x720 screen.
+
+
 Content:
 
 * ## [Dubtrack](https://github.com/Brotat0/Brotat0.github.io/wiki/CSS#dubtrack)
